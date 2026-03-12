@@ -1,0 +1,14 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Config PyCharm
+.idea/
+
+# Pasta de exercícios (não enviar)
+Exercicios/
